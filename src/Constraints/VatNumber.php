@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Prometee\VIESClientBundle\Constraints;
 
+use Symfony\Component\Validator\Attribute\HasNamedArguments;
 use Symfony\Component\Validator\Constraint;
 
 #[\Attribute]
@@ -25,6 +26,7 @@ class VatNumber extends Constraint
     /**
      * @param string[]|null $groups
      */
+    #[HasNamedArguments]
     public function __construct(
         ?string $message = null,
         ?array $groups = null,

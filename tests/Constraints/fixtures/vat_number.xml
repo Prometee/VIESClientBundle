@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<constraint-mapping xmlns="http://symfony.com/schema/dic/constraint-mapping">
+    <class name="Tests\Prometee\VIESClientBundle\Constraints\VatNumberMappingFixture">
+        <property name="vatNumber">
+            <constraint name="Prometee\VIESClientBundle\Constraints\VatNumber">
+                <option name="message">Custom VAT message</option>
+                <option name="groups">custom</option>
+            </constraint>
+        </property>
+    </class>
+</constraint-mapping>
