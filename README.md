@@ -10,7 +10,7 @@ See http://ec.europa.eu/taxation_customs/vies/ for more information.
 
 ## Installation
 
-Requires Symfony 7.4 or 8.1 and later within those major versions. Symfony 6.4 is no longer supported.
+Requires Symfony 7.4 or Symfony 8.2 and later in the 8.x series.
 
 Install using Composer :
 
