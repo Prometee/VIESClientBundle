@@ -42,8 +42,3 @@ class VatNumberTest extends TestCase
         self::assertSame(['custom'], $constraint->groups);
     }
 }
-
-final class VatNumberMappingFixture
-{
-    public string $vatNumber;
-}
